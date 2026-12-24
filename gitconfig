@@ -1,0 +1,5 @@
+# cron-diff-json (pauline-z-mertens): Minimal dependencies, kept intentionally small.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
