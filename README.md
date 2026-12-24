@@ -1,0 +1,1 @@
+Captures crontab diff lines from a Unix socket up to a strict line cap and logs a compact JSON digest alongside checksum manifest fields.
